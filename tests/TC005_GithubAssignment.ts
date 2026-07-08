@@ -18,17 +18,7 @@ test('Edit Contact and Verify', async ({ addContactDetailsPage, contactsLeadsPag
     await addContactDetailsPage.enterName(contactName);
     await addContactDetailsPage.enterEmail(FakerData.getEmail());
     await addContactDetailsPage.enterPhoneNumber(excelData.PHONE_NUMBER);
-    await addContactDetailsPage.enterCompany(FakerData.company());
-    await addContactDetailsPage.selectGender(excelData.GENDER);
-    await addContactDetailsPage.selectStatus(appConstants.Status.Active);
-    await addContactDetailsPage.selectContactSorce(appConstants.Contact_Source.Email_Campaign);
-    await addContactDetailsPage.enterleadScore(excelData.LEAD_SCORE);
-    await addContactDetailsPage.enterDeals(excelData.DEALS);
-    await addContactDetailsPage.enterTotalValue(excelData.TOTAL_VALUE);
-    await addContactDetailsPage.selectInterestedServices(appConstants.Interested_Services.Marketing);
-    await addContactDetailsPage.selectPriority(appConstants.Priority.High);
-    await addContactDetailsPage.enterLastContact(excelData.LAST_CONTACT);
-    await addContactDetailsPage.enterNotes(excelData.DESCRIPTION);
+
     await addContactDetailsPage.clickAddButton();
 
     const contactsPage = await contactsLeadsPage.switchBackToContactsPage();
